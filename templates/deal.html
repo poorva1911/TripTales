@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Deals</title>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Ubuntu', sans-serif;
+
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: linear-gradient(45deg, #3a2eac, #ebaf0b);
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        nav ul li a:hover {
+            background-color: #575757;
+        }
+        .deals {
+            display: flex;
+            flex-direction: column;
+            
+            align-items: center;
+            padding: 10px 0;
+        }
+        .deal {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px;
+            width: 90%;
+           
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .deal img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .deal-content {
+            padding: 15px;
+        }
+        .deal-content h3 {
+            margin: 0 0 10px;
+        }
+        .deal-content p {
+            margin: 0 0 10px;
+            color: #555;
+        }
+        .deal-content .price {
+            font-size: 1.2em;
+            color: #007BFF;
+        }
+        .deal-content .button {
+            display: inline-block;
+            padding: 10px 20px;
+            color: white;
+            background-color: #03264b;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            text-align: center;
+        }
+        .deal-content .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Travel Deals</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="{% url 'index' %}">Home</a></li>
+            <li><a href="{% url 'login' %}">Destinations</a></li>
+            <li><a href="{% url 'index' %}">Deals</a></li>
+            <li><a href="{% url 'index' %}">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="deals">
+        <div class="deal">
+            <!-- <img src="./images/goa.jpg" alt="Destination 1"> -->
+            <div class="deal-content">
+                <h3>Goa</h3>
+                <p>Explore the stunning beaches and iconic landmarks of Goa.</p>
+                <p class="price">$25,000</p>
+                <a href="{% url 'login' %}" class="button">Book Now</a>
+            </div>
+        </div>
+        <div class="deal">
+            <!-- <img src="./images/rajasthan.jpg" alt="Destination 2"> -->
+            <div class="deal-content">
+                <h3>Rajasthan</h3>
+                <p>Experience the vibrant culture and rich history of Rajasthan.</p>
+                <p class="price">$40,000</p>
+                <a href="{% url 'login' %}" class="button">Book Now</a>
+            </div>
+        </div>
+        <div class="deal">
+            <!-- <img src="./images/shimla1.jpeg" alt="Destination 3"> -->
+            <div class="deal-content">
+                <h3>Shimla</h3>
+                <p>Explore Mountains and get lost in scenic beauty of nature.</p>
+                <p class="price">$20,000</p>
+                <a href="{% url 'login' %}" class="button">Book Now</a>
+            </div>
+        </div>
+        <div class="deal">
+            <!-- <img src="./images/kerala.jpg" alt="Destination 4"> -->
+            <div class="deal-content">
+                <h3>Kerala</h3>
+                <p>Track the amazing tea garderns and feel the vibes .</p>
+                <p class="price">$45,000</p>
+                <a href="{% url 'login' %}" class="button">Book Now</a>
+            </div>
+        </div>
+        <!-- Add more deals as needed -->
+    </div>
+</body>
+</html>
